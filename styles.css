@@ -268,6 +268,39 @@ h3 { font-size: 2rem; }
   color: #333;
 }
 
+.career {
+  margin-top: 1.1rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+
+.career-list {
+  list-style: none;
+  margin: 0.7rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.career-list li {
+  padding: 0 0 0.85rem 0.85rem;
+  border-left: 3px solid var(--black);
+}
+
+.career-list li:last-child { padding-bottom: 0; }
+
+.career-when {
+  margin: 0 0 0.2rem;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.25rem;
+  letter-spacing: 0.06em;
+}
+
+.career-list p:last-child {
+  margin: 0;
+  color: #333;
+}
+
 .soon-card {
   margin-top: 1rem;
   padding: 1.1rem 1.1rem 1.15rem;
@@ -378,6 +411,36 @@ h3 { font-size: 2rem; }
 
 .film-placeholder p { margin: 0; }
 
+.action-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: 0.75rem;
+}
+
+.action-grid figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+
+.action-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #111;
+}
+
+.action-grid figcaption {
+  margin-top: auto;
+  padding: 0.55rem 0.65rem 0.65rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -467,6 +530,13 @@ h3 { font-size: 2rem; }
   .honor-strip { grid-template-columns: 1fr 1fr; }
 
   .gallery { grid-template-columns: repeat(4, 1fr); gap: 0.9rem; }
+
+  .action-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+  }
+
+  .action-feature { grid-column: 1 / -1; }
 }
 
 @media (min-width: 980px) {
