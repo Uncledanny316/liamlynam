@@ -9,7 +9,7 @@ Open `index.html` and search for `EDIT:`. That block lists height, weight, seaso
 Current profile numbers on the page: height 5'6", weight 165 lbs, 2026 season stats, and the 2023/2024 honors with the Prairie Ridge Jr. Wolves. The Youth Career timeline covers Pop Warner with the Crystal Lake Raiders, the Prairie Ridge Jr. Wolves years, and the 2026 return to the Crystal Lake Raiders.
 
 - Academics are still **Coming soon**.
-- Highlight film is still **Highlights coming soon**. Paste a Hudl URL or YouTube embed into the highlights section when film is ready.
+- Highlight film is the 2026 YouTube reel, embedded from `https://www.youtube-nocookie.com/embed/P4Xj6nYRmg8`.
 
 ## Local preview
 

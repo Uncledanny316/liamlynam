@@ -384,32 +384,36 @@ h3 { font-size: 2rem; }
 
 .film-card { overflow: hidden; }
 
-.film-placeholder {
-  min-height: 220px;
-  display: grid;
-  place-content: center;
-  text-align: center;
-  gap: 0.35rem;
-  padding: 2rem 1rem;
-  background:
-    linear-gradient(180deg, rgba(17, 17, 17, 0.04), rgba(17, 17, 17, 0.1)),
-    repeating-linear-gradient(
-      -45deg,
-      #f7f7f7,
-      #f7f7f7 12px,
-      #efefef 12px,
-      #efefef 24px
-    );
+.film-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--black);
 }
 
-.film-mark {
-  margin: 0;
+.film-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.film-note {
+  padding: 0.9rem 1.1rem 1.05rem;
+}
+
+.film-note p {
+  margin: 0 0 0.45rem;
+  color: #333;
+}
+
+.film-note a {
   font-family: "Bebas Neue", Impact, sans-serif;
-  font-size: 2.4rem;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  border-bottom: 2px solid var(--black);
 }
-
-.film-placeholder p { margin: 0; }
 
 .action-grid {
   display: grid;
